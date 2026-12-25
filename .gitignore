@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Datasets & large files
+data/
+datasets/
+*.csv
+*.zip
+*.tar.gz
+*.h5
+*.pkl
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+checkpoints/
+runs/
+logs/
+weights/
+
+# Environment & secrets
+.env
+*.env
+config.json
+secrets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TensorBoard
+events.out.tfevents.*
+
+# Build
+build/
+dist/
